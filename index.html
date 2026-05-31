@@ -1,0 +1,62 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" type="image/png" href="favicon.png">
+    <title>Newbarn 2000</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="sidebar">
+                <li onclick="hideSideBar()"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#1f1f1f"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="reviews.html">REVIEWS</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">NEWBARN 2000</a></li>
+                <li class="hideOnMobile"><a href="index.html">HOME</a></li>
+                <li class="hideOnMobile"><a href="about.html">ABOUT</a></li>
+                <li class="hideOnMobile"><a href="reviews.html">REVIEWS</a></li>
+                <li class="hideOnMobile"><a href="gallery.html">GALLERY</a></li>
+                <li class="menu-button" onclick=showSideBar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#1f1f1f"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+            </ul>
+        </nav>
+    </header>
+    <script>
+        function showSideBar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+        }
+        function hideSideBar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+        }
+    </script>
+    <section>
+        <h1 class="quote">Step off the grid. Arrive as yourself. Leave restored.</h1>
+    </section>
+
+    <!-- This wrapper keeps the items below the quote, but side-by-side with each other -->
+    <div class="main-content">
+        
+        <!-- Left Side: Booking Buttons -->
+        <section class="booking-buttons">
+            <ul>
+                <li><a target="_blank" href="https://www.airbnb.co.uk/rooms/1591300061657142380?unique_share_id=cd4d1eaa-e745-4402-b1d0-7f7d9c3d3f55&viralityEntryPoint=1&s=76&source_impression_id=p3_1779789376_P31Pu3e2d23R-Xgi">airbnb</a></li>
+                <li><a target="_blank" href="https://www.booking.com/hotel/gb/sleeps-1-retro-wifi-parking-fireplace-bbq.en-gb.html?aid=898224&app_hotel_id=15560462&checkin=2026-08-21&checkout=2026-08-23&from_sn=ios&group_adults=1&group_children=0&label=hotel_details-A5vncW%401779788036&no_rooms=1&req_adults=1&req_children=0&room1=A%2C">Booking.com</a></li>
+            </ul>
+        </section>
+
+        <!-- Right Side: Review -->
+        <section class="review">
+            <h2>"The cutest place to stay! Everything you need, in one quirky small space - loved it!"</h2>
+            <h2>⭐ 5/5</h2>
+        </section>
+
+    </div>
+</body>
+</html>

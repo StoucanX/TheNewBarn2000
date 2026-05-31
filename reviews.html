@@ -1,0 +1,88 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" type="image/png" href="favicon.png">
+    <title>Newbarn 2000</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="sidebar">
+                <li onclick="hideSideBar()"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#1f1f1f"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="reviews.html">REVIEWS</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">NEWBARN 2000</a></li>
+                <li class="hideOnMobile"><a href="index.html">HOME</a></li>
+                <li class="hideOnMobile"><a href="about.html">ABOUT</a></li>
+                <li class="hideOnMobile"><a href="reviews.html">REVIEWS</a></li>
+                <li class="hideOnMobile"><a href="gallery.html">GALLERY</a></li>
+                <li class="menu-button" onclick=showSideBar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#1f1f1f"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+            </ul>
+        </nav>
+    </header>
+    <script>
+        function showSideBar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+        }
+        function hideSideBar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+        }
+    </script>
+
+    <section class="reviews-page">
+        <div class="reviews-wrapper">
+            <h1 class="page-title">What Our Guests Say</h1>
+            
+            <div class="reviews-container">
+                
+                <!-- Review Card 1 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="stars"></span>
+                        <span class="review-date">April 2026</span>
+                    </div>
+                    <p class="review-text">"I've had the absolute best little stay here in the New Barn. Every detail thought about. Hot tub welcoming after a long day. I'll definitely be coming back!"</p>
+                    <h3 class="reviewer-name"></h3>
+                </div>
+
+                <!-- Review Card 2 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="stars"></span>
+                        <span class="review-date">April 2026</span>
+                    </div>
+                    <p class="review-text">"A LITTLE PIECE OF HEAVEN"</p>
+                    <h3 class="reviewer-name"></h3>
+                </div>
+
+                <!-- Review Card 3 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="stars"></span>
+                        <span class="review-date">May 2026</span>
+                    </div>
+                    <p class="review-text">"I really needed a break from the busyness of life and this is just perfect. I will definitely be back!"</p>
+                    <h3 class="reviewer-name">- Josephine</h3>
+                </div>
+
+                <!-- Review Card 4 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <span class="stars"></span>
+                        <span class="review-date">May 2026</span>
+                    </div>
+                    <p class="review-text">"First time visiting. Very sorry I wasn't staying longer!"</p>
+                    <h3 class="reviewer-name">- Carolyn</h3>
+                </div>
+
+            </div>
+        </div>
+    </section>

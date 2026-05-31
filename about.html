@@ -1,0 +1,54 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" type="image/png" href="favicon.png">
+    <title>Newbarn 2000</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="sidebar">
+                <li onclick="hideSideBar()"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#1f1f1f"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="reviews.html">REVIEWS</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">NEWBARN 2000</a></li>
+                <li class="hideOnMobile"><a href="index.html">HOME</a></li>
+                <li class="hideOnMobile"><a href="about.html">ABOUT</a></li>
+                <li class="hideOnMobile"><a href="reviews.html">REVIEWS</a></li>
+                <li class="hideOnMobile"><a href="gallery.html">GALLERY</a></li>
+                <li class="menu-button" onclick=showSideBar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#1f1f1f"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+            </ul>
+        </nav>
+    </header>
+    <script>
+        function showSideBar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+        }
+        function hideSideBar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+        }
+    </script>
+<section class="about-content">
+    <h1 class="about-title">ABOUT</h1>
+    
+    <!-- This container must wrap BOTH the image and the text -->
+    <div class="about-info">
+        <img src="Paul.jpeg" class="paul" alt="Paul">
+        
+        <div class="about-content-text">
+            A lovingly curated retro loft perched on the very edge of Dartmoor — just for you. Whether you're here to hike the ancient moorland, work remotely with fast WiFi and room to think, or simply exhale after a long stretch of life, this is your place.
+            <br><br>
+            Soak under the stars in your private hot tub, cook in a well-stocked kitchen, and wake up to a view that reminds you why you came. The loft is a retro-styled hideaway full of character — think warm tones, vintage finds, and considered details that feel personal rather than generic. It sleeps one in true comfort, designed around the solo traveller who values peace, space, and a little style.
+            <br><br>
+            Outside, your own private outdoor terrace with seating and hot tub looks out across open moorland and fields — perfect for morning coffee, evening stargazing, or simply sitting with your thoughts. The entire loft is yours — full private access. Self check-in with lockbox. With host’s Paul & Jude available by message if you need anything, but otherwise we give you the space you came for.
+        </div>
+    </div> 
+</section>
